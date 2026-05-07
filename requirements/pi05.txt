@@ -1,0 +1,4 @@
+# LeRobot 0.5.0 pi extra (from package METADATA)
+# Mirrors: pip install -e ".[pi]" without reinstalling lerobot.
+transformers>=5.3.0,<6.0.0
+scipy>=1.14.0,<2.0.0

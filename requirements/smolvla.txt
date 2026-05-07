@@ -1,0 +1,7 @@
+# LeRobot 0.5.0 smolvla extra (from package METADATA)
+# Mirrors: pip install -e ".[smolvla]" without reinstalling lerobot.
+# Keep this file to model-specific deps only.
+transformers>=5.3.0,<6.0.0
+num2words>=0.5.14,<0.6.0
+accelerate>=1.7.0,<2.0.0
+safetensors>=0.4.3,<1.0.0

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+
+# Local results/artifacts
+results/
+bin/results/
+bin/new_rsults/
+*.jsonl
+*.csv
+*.png
+*.pdf
+*.svg
+
+# Data and caches
+lerobot_data/
+.cache/
+
+# Secrets/tokens
+token
+stored_tokens
+*.env
+
+# Editors/OS
+.vscode/
+.DS_Store
